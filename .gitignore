@@ -1,0 +1,9 @@
+
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+data/cleaned_network_traffic.csv
+data/network_traffic.csv
+data/X_sequences.npy
